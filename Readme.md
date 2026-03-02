@@ -1,0 +1,3 @@
+# backend learning with javasript
+
+- [Model link](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa2RlNVZKY1dHMFJRREhEbzcyWFM1aTVuTXdwZ3xBQ3Jtc0trOEZCajJydHlQbFJTa0lUcE05b3psb0pjMlpNSFYzaGRfcDZfZXZFOXRrcTFKdXItVmlscDh1SWQ2eE9Oemw5WDl1VHBxWng4NDNQaUhrdnlIWUpQU0x0WUhBdnhZbzRlY2JhMk0tbkF1S0VnblNjVQ&q=https%3A%2F%2Fapp.eraser.io%2Fworkspace%2FYtPqZ1VogxGy1jzIDkzj%3Forigin%3Dshare&v=9B4CvtzXRpc)
